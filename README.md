@@ -2,13 +2,13 @@
 
 **¿Qué cambió en tu PC entre dos momentos?** Compara el uso de RAM y CPU de tus aplicaciones antes y después de abrir un juego, cambiar de navegador o activar una extensión.
 
-[Versiones para Windows](https://github.com/iSekro/PulseDiff/releases) · [Cómo se mide](#cómo-se-mide) · [Compilar y probar](#compilar-y-probar)
+[Descargar PulseDiff 1.0 para Windows (ZIP)](https://github.com/iSekro/PulseDiff/releases/download/v1.0.0/PulseDiff-1.0-Windows.zip) · [Cómo se mide](#cómo-se-mide) · [Compilar y probar](#compilar-y-probar)
 
-![Ejemplo con un juego, un navegador y cinco aplicaciones más](docs/demo.png)
+![Ejemplo con un juego, un navegador y cinco aplicaciones más](https://github.com/iSekro/PulseDiff/releases/download/v1.0.0/demo.png)
 
 ## Primera comparación
 
-1. Ejecuta PulseDiff en Windows x64 con .NET Framework 4.8. Funciona sin instalación ni permisos de administrador.
+1. Extrae el ZIP y ejecuta PulseDiff.exe en Windows x64 con .NET Framework 4.8. Funciona sin instalación ni permisos de administrador.
 2. Pulsa **Medir A**. Cada medición tarda unos dos segundos.
 3. Cambia una sola cosa y espera a que termine de cargar. Pulsa **Medir B**.
 4. Ordena por RAM o CPU. **Repetir B** conserva la referencia. **Reiniciar** borra las dos mediciones.
